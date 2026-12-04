@@ -1,0 +1,4 @@
+image,store,quantity,total_krw,note
+R01.png,석쌤문구,2,8000,선명한 영수증
+R02.png,대구텀블러샵,3,45000,기울어지고 잡음이 있음
+R03.png,펜하우스,5,,합계 부분이 얼룩으로 가려짐 → 정답은 null

@@ -1,0 +1,6 @@
+{
+  "_설명": "API 키 없이 실습하기 위한 모의 응답입니다. 실제 모델 출력이 아니며, 일부러 틀린 값 2개를 넣어 두었습니다.",
+  "R01.png": {"store": "석쌤문구", "quantity": 2, "total_krw": 8000},
+  "R02.png": {"store": "대구텀블러샵", "quantity": 3, "total_krw": 46000},
+  "R03.png": {"store": "펜하우스", "quantity": 5, "total_krw": 10000}
+}
